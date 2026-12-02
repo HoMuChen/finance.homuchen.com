@@ -1,6 +1,6 @@
 # 第一層：NVIDIA 與台積電（含 AMD / Broadcom / SK hynix 交叉驗證）
 
-> 更新日期：2026-11-30（第 10.3 節記憶體合約價）
+> 更新日期：2026-12-02（第 10.3 節 11 月記憶體合約價）
 > 原始資料：`data/L1_nvidia_tsmc.csv`（長格式，共 754 筆，每筆都附來源 URL、日期與品質標記）
 > 涵蓋期間：NVIDIA FY25Q1–FY27Q2（日曆 2024Q1–2026Q2）；台積電 2024Q1–2026Q3，另含 2026 年 1–9 月月營收
 > 品質標記：[官方] 財報、SEC 申報或法說 ｜ [報導] 媒體報導 ｜ [估計] 分析師或研究機構估算 ｜ 「/計算」表示由官方數字推導
@@ -477,12 +477,16 @@ DRAM（含 HBM）是主要指標，NAND 是輔助：AI 伺服器主要用 HBM �
 | 3Q26 預估（7 月） | 伺服器 DRAM 季增 13–18%（長約壓抑漲幅） | — | https://www.trendforce.com/presscenter/news/20260709-13140.html |
 | 4Q26 預估（9/30） | 一般 DRAM 季增 10–15%，「漲幅放緩」；含 HBM 約 15–20% | 整體季增 15–20%；企業級 SSD 是唯一漲幅擴大的品類（媒體轉述 23–28%）；消費端 SSD 漲幅受壓 | https://www.trendforce.com/presscenter/news/20260930-13258.html |
 | 2026-10 月合約價 | DDR4 8Gb（PC）US$26 → 27.50，月增 5.8% | 128Gb MLC 持平於 US$30.61，**21 個月來第一次沒漲** | https://tech-insider.org/dram-record-high-nand-flat-21-months-october-2026/ |
+| 2026-11 月合約價 | DDR4 8Gb（PC）US$27.50 → 28，月增 1.8%（創新高，漲幅縮小）；消費型 DRAM 持平 | 128Gb MLC US$30.61 → 28.20，**月減 8.0%，23 個月來第一次下跌** | https://en.sedaily.com/market/2026/11/30/dram-price-growth-slows-to-18-percent-in-november-as-nand |
 | 4Q26 PC 預估（11/11） | PC DRAM 季增 13–18%（3Q26 18–23%），漲幅縮小；PC 品牌成品庫存偏高 | 消費端 SSD 季增 < 5% | https://www.trendforce.com/presscenter/news/20261111-13303.html |
 | 4Q26／1Q27 NAND 預估（11/19） | — | 4Q26 季增 **8–13%**（9/30 估 15–20%）；**1Q27 季減 0–5%**，2Q27 起所有品類下跌；現貨修正超過 20% | https://www.trendforce.com/presscenter/news/20261119-13314.html |
 | 2027 展望（11/25） | 2027 營收下修到 $1.15T（年增 69%）；季漲幅逐步縮小，下半年可能持平 | 2027 營收下修到 $419.3B（年增 29%） | https://www.trendforce.com/presscenter/news/20261125-13321.html |
 | 2028 展望（11/27） | 基準情境 1Q28 起所有品類下跌；悲觀情境一般 DRAM 4Q27 就轉跌 | — | https://www.trendforce.com/presscenter/news/20261127-13327.html |
 
-- 2026-11-30 查：11 月的月合約價（DDR4 8Gb、128Gb MLC）還沒查到，表上最新仍是 10 月。TrendForce 11/19–11/27 三篇新聞稿 [報導:TrendForce]：
+- 2026-12-02 查：11 月合約價已有報導（DRAMeXchange 11/30 公布，Seoul Economic Daily 轉述；TrendForce 原報告要付費，沒看到原文）[報導]：
+  - **DRAM**：還在漲，10.5 的「連 2 個月月減」不成立，不算第 1 項。報導說 TrendForce 認為年底議價大致完成、價格將持平，伺服器 DRAM 仍漲，DDR4／DDR5 現貨轉跌。
+  - **NAND**：第一次月減，和 11/19 下修的季預估同方向。128Gb MLC 是舊規格，單月數字要保守看（同 10 月持平的提醒）。
+- 2026-11-30 查：TrendForce 11/19–11/27 三篇新聞稿 [報導:TrendForce]：
   - **誰在砍**：中國 CSP 削減 2027 年企業級 SSD 和伺服器 DRAM 訂單，沒有點名公司和幅度。原因是 GPU 短缺、庫存偏高、token 價格競爭。美國 CSP 再度上修 2027 需求：NAND 補不滿中國砍的量，DRAM 大致補上。
   - **怎麼歸類**：GPU 短缺屬於供給受限；庫存偏高和 token 價格競爭偏需求面。砍單的是中國 CSP，第 1 項看的四大雲方向相反，所以不算第 1 項（Claude 判斷）。
   - **對照 10.5**：「下一季預估轉為持平或下跌」只有 NAND 成立，是第一個亮起的旁證；DRAM 還在漲，「連 2 個月月減」沒有成立。
