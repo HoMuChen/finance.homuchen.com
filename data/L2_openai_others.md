@@ -138,6 +138,7 @@
 | 2026-08 | 員工次級出售 | ~$7B | $852B（持平） | [報導] | https://explodingtopics.com/blog/openai-revenue |
 | 2026-09-15 | 洽談新輪 | — | >$1.2T | [報導:Bloomberg] | https://www.bloomberg.com/news/articles/2026-09-15/openai-weighing-funding-round-at-over-1-2-trillion-valuation |
 | 2026-09-29 | 洽談 pre-IPO 輪 | ≥$30B | ~$1.4T（pre） | [報導:Bloomberg/TechCrunch] | https://techcrunch.com/2026/09/29/openai-reportedly-in-talks-to-raise-30b-round-at-1-4t-valuation/ |
+| **2026-10-31～11-30** | **上面那輪只募到約一半**（2026-12-03 補記）：目標 $30B、估值 $1.4T；10/31 前目標已降到約 $20B，承諾約 $11B；11/06 報導以同估值首次交割 $11B；11/12 知情人士說募到 **$15B**（是否含首次交割的 $11B 不明）；WSJ 約 11/30 標題「募到不到 $30B 目標的一半」。估值 **$1.25T（pre，CFO Sarah Friar 說法）**，低於原本的 $1.4T。報導提到的參與者有 SoftBank、MGX，沒有公開領投方。**OpenAI 未證實金額、投資人和估值**。報導的原因：兆元估值要靠多年年增約 50% 才撐得住、2026 營業虧損預估約 $14B、Anthropic IPO 吸走資金（後兩點是 Futurism 轉述 WSJ，未核對原文） | $11–15B | $1.25T（pre） | [報導:知情人士，經 24/7 Wall St.；WSJ，經 NewsLantern/Futurism 轉述] | https://247wallst.com/investing/2026/11/13/openai-raised-only-15-billion-half-what-it-wanted/ ；https://newslantern.com/news/26306/2026-12-01/openai-s-30-billion-fundraising-round-stalls-at-11-billion-as-ai ；https://qz.com/openai-raises-11-billion-short-30-billion-funding-target-110726 |
 
 **IPO**
 - 秘密遞交 S-1 草案：日期報導不一（2026-05-22 或 2026-06-08）；承銷商傳為 Goldman Sachs、Morgan Stanley。[報導:多家，次級] https://www.noqta.tn/en/news/openai-confidential-ipo-filing-trillion-valuation-2026 ；https://app.sentisense.ai/stories/openai-files-for-confidential-ipo-awaits-public-listing-06092026

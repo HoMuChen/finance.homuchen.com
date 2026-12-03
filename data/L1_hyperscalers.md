@@ -378,6 +378,7 @@ AMZN 用自己的口徑計算，TTM FCF 2026Q2 為 −$7.6bn，2026Q3 為 −$42
 | 待決事項 | 原本州空氣許可要在 2026-11-23 前決定；Green Chile 管線還要 FERC 核准 | [報導] | 同上 |
 | **空氣許可延期**（2026-11-11 新增） | 11/03 申請人 Yucca Growth Infrastructure 和州環境部空品局聯合聲請取消 12/7 公聽會，空品局說需要更多時間審 10 月的修正；**申請人明確放棄 11/23 決定期限**。11/06 聽證官 James Browning 准許取消，要等空品局交出修正建議才重排，沒有新期限；空品局每週更新卷宗，11/19 起約每兩週開狀態會議；同時駁回環團再次聲請駁回申請。**許可沒有核准也沒有否決**，下一個可查的里程碑是空品局的修正建議。歸類不變：供給受限 | [報導:Organ Mountain News 2026-11-05、Microgrid Media 2026-11-08] | https://www.organmountainnews.com/project-jupiter-air-permit-deadline-waived-hearing-delay-2026/ ；https://microgridmedia.com/project-jupiter-air-permit-hearing-delayed/ |
 | 市場反應 | 當天 Oracle −4%、Blue Owl −4%、Bloom −6% | [報導] | 同上 |
+| **貸款折價轉賣**（2026-12-03 新增） | HSBC 把 $18B Jupiter 建設貸款中約 $300M 的部分以約 85 折賣出（Bloomberg 11/16）；ING 拍賣的 $500M 資料中心貸款含 $25M Jupiter，出價太低沒有清完。銀行是用價格表態，不是違約；但 Jupiter 的債有了參考價，代表市場開始替延後風險打折。細節見 `data/X_circular_financing.md` 2.2 | [報導:Bloomberg，經 TIKR、24/7 Wall St.] | https://www.tikr.com/blog/banks-are-dumping-ai-debt-hsbc-sold-stargate-loans-at-a-roughly-15-discount-bad-news-for-oracle |
 
 Jupiter 屬於 Oracle 對 OpenAI 約 $300B／4.5GW 的合約（見 `data/L2_openai_others.md`）。延後的原因是供氣，不是 OpenAI 融資，所以先歸在供給受限。
 
