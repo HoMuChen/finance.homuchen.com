@@ -33,6 +33,7 @@
 | 2026-02 底 | $25B+ | [報導:The Information] | 同上；https://finance.yahoo.com/technology/article/openais-annualized-revenue-20-billion-lower-than-prior-investor-estimates-174058048.html |
 | 2026-08 中 | $40B+ | [報導:Bloomberg, 2026-08-13] | https://finance.yahoo.com/technology/ai/articles/openai-annualized-revenue-tops-40-111122841.html |
 | 2026-09 底 | ~$50B | [報導:FT；Bloomberg；Axios 2026-10-08] | https://finance.yahoo.com/technology/ai/articles/openai-expects-70-billion-annualized-014338719.html （Bloomberg, 2026-10-09） |
+| **2026-11 底**（2026-12-06 新增） | **~$50B**，和 9 月底差不多（兩個月沒有成長），比內部 Q4 目標低約 20%。報導的原因是 GPT-6.2 反應不佳，消費者和企業花費低於預期。年化是用有效訂閱加近期用量外推，不是 11 月實際營收；OpenAI 未證實 | [報導:WSJ 2026-12-03 晚間，知情人士；經 CNBC] | https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html ；https://mlq.ai/news/openai-annualized-revenue-stalls-at-50b-in-november-20-below-internal-q4-target-wsj-reports/ |
 | 2026-09 流傳數字 | ~$68–70B | [估計:投資人以 Anthropic 口徑換算，含雲端合作夥伴毛額營收] | https://finance.yahoo.com/technology/article/openais-annualized-revenue-20-billion-lower-than-prior-investor-estimates-174058048.html （2026-10-09） |
 | 2026 年底目標 | ≥$70B | [報導:Bloomberg，知情人士] | https://finance.yahoo.com/technology/ai/articles/openai-expects-70-billion-annualized-014338719.html |
 
