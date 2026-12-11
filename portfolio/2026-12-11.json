@@ -1,0 +1,87 @@
+{
+  "as_of": "2026-12-11",
+  "risk_free": 0.017,
+  "kelly_fraction": 0.5,
+  "stress_rho": 0.4,
+  "vol_window_years": 5,
+  "vol_method": "max",
+  "vol_method_note": "max = 日與週波動取大者；5 年含 2022 熊市，較保守。可用 vol_override 手動指定，例如 {\"TSMC\": 0.32}",
+  "rho_window_years": 2,
+  "cash_like_weight": 0.258,
+  "cash_like_note": "現金 + 期貨權益數（空手）",
+  "assets": [
+    {
+      "name": "TSMC",
+      "source": "finmind",
+      "dataset": "TaiwanStockPriceAdj",
+      "data_id": "2330",
+      "currency": "TWD",
+      "price": 2010,
+      "income_12m": 26,
+      "income_note": "未來 12 個月股利假設：季配約 6.5 元",
+      "scenarios": [
+        {
+          "name": "樂觀：N2 放量、漲價落實",
+          "price": 3500,
+          "prob": 0.2,
+          "basis": "2028 EPS 175 x 20 倍"
+        },
+        {
+          "name": "基本（使用者目標）",
+          "price": 3000,
+          "prob": 0.45,
+          "basis": "2028 EPS 160 x 18.75 倍"
+        },
+        {
+          "name": "降溫：CapEx 成長放緩",
+          "price": 2320,
+          "prob": 0.2,
+          "basis": "2028 EPS 145 x 16 倍"
+        },
+        {
+          "name": "空頭：AI 循環見頂",
+          "price": 1400,
+          "prob": 0.15,
+          "basis": "2028 營收 −10~−20%、EPS 80–105 × 低谷 11–14 倍；對照 2022 高點後 −46%（2,585 → ~1,400）。原 1,690（EPS 125 × 13.5）較像營收持平"
+        }
+      ],
+      "weight": 0.5614
+    },
+    {
+      "name": "BTC",
+      "source": "yahoo",
+      "ticker": "BTC-USD",
+      "currency": "USD",
+      "price": 46918,
+      "income_12m": 0,
+      "scenarios": [
+        {
+          "name": "樂觀",
+          "price": 120000,
+          "prob": 0.2,
+          "basis": "接近前高 ~12.6 萬；使用者 2026-12-11 設定（原 150,000）"
+        },
+        {
+          "name": "基本（使用者目標）",
+          "price": 90000,
+          "prob": 0.4,
+          "basis": "使用者判斷；2026-12-11 設定（原 120,000）"
+        },
+        {
+          "name": "盤整",
+          "price": 47000,
+          "prob": 0.2,
+          "basis": "持平（現價附近）；原 82,000 是 11/04 時的持平，Claude 依定義改成現價，使用者未指定"
+        },
+        {
+          "name": "空頭",
+          "price": 30000,
+          "prob": 0.2,
+          "basis": "約 −36%；從 12.6 萬高點約 −76%，對應歷史熊市低端；使用者 2026-12-11 設定（原 50,000）"
+        }
+      ],
+      "weight": 0.1806
+    }
+  ],
+  "update_note": "2026-12-11：使用者要求重算（12/9 FOMC 升息觸發總經 FOMC 項）。決策價更新為台積電 2,010（12/11 收盤；原用盤中 12:38 的 2,030）、BTC 46,918（Yahoo 12/11）。11/04 後假設沒有買賣，比例按價格換算（未計台幣匯率與股利）。台積電情境與機率沒有改。BTC 現價已低於原空頭情境 50,000，使用者重設 BTC 目標：樂觀 120,000、基本 90,000、空頭 30,000；盤整依「持平」定義改為 47,000（Claude 推定）；機率沒有改。"
+}
