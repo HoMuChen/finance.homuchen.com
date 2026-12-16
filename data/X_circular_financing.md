@@ -222,7 +222,7 @@
 | 客戶集中 | CoreWeave 67% 來自 Microsoft；Microsoft RPO 32–45% 來自 OpenAI；Oracle RPO 約 45% 估來自 OpenAI | 單一模型公司失速會同時擊中多家 |
 | 承諾/營收比 | OpenAI 明確合約 ~$682B ÷ 2026E 營收 $36B ≈ 19x | 履約依賴持續融資 |
 | 投資承諾縮水 | NVIDIA $100B → $30B；Stargate $1.4T → $600B（公司目標）；Abilene 擴建取消 | 早期頭條數字不應直接計入需求 |
-| 晶片商轉為擔保人 | NVIDIA 擔保 $105B 租約、$6.3B 回購保證；Broadcom 擔保 Anthropic $29B 租約 | 需求風險從模型公司轉移到供應商資產負債表 |
+| 晶片商轉為擔保人 | NVIDIA 擔保 $105B 租約、$6.3B 回購保證；Broadcom 擔保 Anthropic $29B 租約（2026-12 單一報導：Broadcom 對 AI 客戶算力租約的擔保會從約 $1.5B 增到 FY27 年底約 $50B，未核實，見 `L1_nvidia_tsmc.md` 1.3 節） | 需求風險從模型公司轉移到供應商資產負債表 |
 | 利息侵蝕 | CoreWeave Q2 利息 $640M = 營收 25%，Q3 指引更高 | neocloud 對利率與續約高度敏感 |
 
 ---

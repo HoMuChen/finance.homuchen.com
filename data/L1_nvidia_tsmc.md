@@ -134,7 +134,7 @@ FCF 等於營業現金流減資本支出（NT$，/計算）。2026Q3 的營業�
 | 2025Q4 | 5.38 | （FY26Q1）8.4 | 32.8 / 19.2 |
 | 2026Q1 | 5.78 | （FY26Q2）10.8 | 52.6 / 37.6 |
 | 2026Q2 | 6.72 | （FY26Q3）16.7 | 79.3 / 60.5 |
-| 2026Q3 | 8.55 | （FY26Q4）待公布（12 月） | 104.6 / 83.3 |
+| 2026Q3 | 8.55 | （FY26Q4）22.3 | 104.6 / 83.3 |
 
 ¹ Broadcom 的季度大約落後日曆季一個月。
 \* 子代理人憑記憶填入、尚未回原始財報核對，CSV 的 quality 欄標「憑記憶未回查」，使用前請先核對。現在只剩 SK hynix 的數字；AMD 的數字 2026-11-04 已用 SEC 8-K 的財報新聞稿核對，全部相符（2024 全年資料中心 12,579 百萬美元，等於四季加總）。
@@ -143,9 +143,12 @@ FCF 等於營業現金流減資本支出（NT$，/計算）。2026Q3 的營業�
 其他交叉驗證資料：
 
 - **Broadcom**
-  - 下季（FY26Q4）AI 營收指引 US$21.7B。
-  - 2025 年 12 月 AI backlog 為 US$73B，FY26Q2 單季 AI 訂單超過 US$30B。
-  - 管理層說 FY27 AI 營收會超過 US$100B。
+  - **FY26Q4（8–10 月，2026-12-09 公布）**：營收 US$35.4B（年增 97%）；AI 半導體 US$22.3B（年增 245%），高於指引 21.7B。FY27Q1 指引：營收 US$38.7B、AI 半導體 US$26.0B（季增約 17%）[官方:[8-K EX-99](https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm)；文件本體 SEC 擋自動抓取，數字用 EDGAR 全文檢索逐一確認，對照組命中 0]。股利調高到每季 $0.72，另授權 $20B 買回（到 2027 年底）[官方]。
+  - 法說會：**FY27 AI 營收目標從 US$115B 上調到 US$125B**；XPU 約占 AI 營收 75%；毛利率 73%，FQ1 指引約 71%，原因是 AI 產品裡記憶體占比提高 [報導:[StockAnalysis](https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/)、[SiliconANGLE](https://siliconangle.com/2026/12/09/its-business-as-usual-for-broadcom-as-ai-chip-sales-surge-245-driving-another-earnings-and-revenue-beat/)]。Hock Tan 承認 FY27 部署可能有延遲，但不預期重大中斷；被問到客戶自有設計（COT）時股價盤後回落 [報導:Benzinga、Stocktwits]。
+  - **為 AI 客戶算力租約提供的擔保**：單一報導說會從目前約 US$1.5B 增加到 FY27 年底約 US$50B [報導:[Crypto Briefing](https://cryptobriefing.com/broadcom-projects-ai-compute-lease-guarantees-to-hit-50b-by-fy27/)，單一來源未核實]；和 `X_circular_financing.md` 第 4b 項的 Anthropic 擔保上限 $29B 口徑不同，關係不明。
+  - 股價（FinMind）：12/9 $316.37 → 12/10 $322.66（+2.0%）→ **12/11 $350.80（+8.7%）** → 12/15 $349.95。財報後兩天上漲，和 12/4 前後 AI 股的賣壓方向相反。
+  - 判讀：AI 營收高於指引、下季再季增約 17%、FY27 目標上調，Google TPU 等 ASIC 的需求沒有轉弱，對台積電 2027 年 HPC 是正面讀數。毛利率下滑是記憶體成本轉嫁，和第 10 節記憶體漲價一致。
+  - 舊紀錄：2025 年 12 月 AI backlog 為 US$73B，FY26Q2 單季 AI 訂單超過 US$30B。
 - **Micron**：FY26Q4 營收 US$54.2B，一年前同季是 11.3B。
 - **SK hynix**：2026 年 HBM 已售罄（[報導]），2Q26 開始量產出貨 HBM4。2026Q3 營業利益率 80%，詳見第 10 節。
 - **AMD**：2026Q3 資料中心 $8.55B（年增 97%）；Q4 指引資料中心季增約 50%；公司預期 2027 年營收成長超過 80%。細節見第 12 節。2025 年 10 月與 OpenAI 簽下 6GW 合約，附最多 1.6 億股的認股權證。
