@@ -810,3 +810,10 @@ Broadcom,2026Q3,FY26Q4,total_revenue,35.4,USD_bn,https://www.sec.gov/Archives/ed
 Broadcom,2026Q4,FY27Q1,next_q_ai_revenue_guidance,26.0,USD_bn,https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm,2026-12-09,官方
 Broadcom,2026Q4,FY27Q1,next_q_revenue_guidance,38.7,USD_bn,https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm,2026-12-09,官方
 Broadcom,2026Q3,FY26Q4,fy27_ai_revenue_target,125,USD_bn,https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/,2026-12-09,報導(法說;原115)
+Micron,2026Q4,FY27Q1,revenue,63.61,USD_bn,https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm,2026-12-17,官方(季度截至2026-12-03；約9-11月；指引61.5±1.5)
+Micron,2026Q4,FY27Q1,non_gaap_gross_margin,87.0,pct,https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm,2026-12-17,官方(GAAP 86.7%；非GAAP自本季起排除權益投資損益並回溯調整)
+Micron,2026Q4,FY27Q1,cloud_memory_unit_revenue,20.91,USD_bn,https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm,2026-12-17,官方
+Micron,2026Q4,FY27Q1,core_datacenter_unit_revenue,20.89,USD_bn,https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm,2026-12-17,官方
+Micron,2026Q4,FY27Q1,net_capex,11.73,USD_bn,https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm,2026-12-17,官方(毛額13.21)
+Micron,2027Q1,FY27Q2,next_q_revenue_guidance,68.0,USD_bn,https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm,2026-12-17,官方(±1.5B)
+Micron,2027Q1,FY27Q2,next_q_gross_margin_guidance,87,pct,https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm,2026-12-17,官方(約87%；GAAP與non-GAAP相同)
